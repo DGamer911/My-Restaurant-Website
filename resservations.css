@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: #e8e8e8;
+    height: 100vh;
+}
+.container{
+    height: 100%;
+}
+.reservation-contact{
+    height: 70%;
+}
+
+.card-info{
+    max-width: 350px;
+    width: 100%;
+    height: 100px;
+}
+
+h1{
+    font-family: serif;
+}
+
+textarea{
+    resize: none;
+}
+
+input:focus{
+    outline: none !important;
+}
+.reservation,
+.contact{
+    width: 50% !important;
+}
+
+@media (max-height:768px){
+    .reservation-contact{
+        flex-direction: row;
+    }
+    .reservation,
+    .contact{
+        width: 100% !important;
+    }
+}

@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=BBH+Sans+Bogle&family=BBH+Sans+Hegarty&family=Bebas+Neue&family=Licorice&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+    <script src="./main.js" defer></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Prime Eats</title>
+  </head>
+  <body>
+    <header class="top-0 position-relative">
+      <div
+        class="upper-header align-items-center bg-secondary p-2 text-center justify-content-center d-flex"
+      >
+        <div
+          class="text-logo d-flex gap-2 align-items-center justify-content-center"
+        >
+          <h1 class="text text-light fs-4 text-center">Prime Eats</h1>
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            fill="currentColor"
+            class="bi bi-fork-knife rounded-circle bg-light p-1 text-dark"
+            viewBox="0 0 16 16"
+          >
+            <path
+              d="M13 .5c0-.276-.226-.506-.498-.465-1.703.257-2.94 2.012-3 8.462a.5.5 0 0 0 .498.5c.56.01 1 .13 1 1.003v5.5a.5.5 0 0 0 .5.5h1a.5.5 0 0 0 .5-.5zM4.25 0a.25.25 0 0 1 .25.25v5.122a.128.128 0 0 0 .256.006l.233-5.14A.25.25 0 0 1 5.24 0h.522a.25.25 0 0 1 .25.238l.233 5.14a.128.128 0 0 0 .256-.006V.25A.25.25 0 0 1 6.75 0h.29a.5.5 0 0 1 .498.458l.423 5.07a1.69 1.69 0 0 1-1.059 1.711l-.053.022a.92.92 0 0 0-.58.884L6.47 15a.971.971 0 1 1-1.942 0l.202-6.855a.92.92 0 0 0-.58-.884l-.053-.022a1.69 1.69 0 0 1-1.059-1.712L3.462.458A.5.5 0 0 1 3.96 0z"
+            />
+          </svg>
+        </div>
+      </div>
+      <div
+        class="lower-header bg-light p-2 d-flex justify-content-center gap-4 top-50 position-sticky"
+      >
+        <a href="./reservations.html" class="text-dark text-decoration-none"
+          >Reservation</a
+        >
+        <a href="./menu.html" class="text-dark text-decoration-none">Menu</a>
+        <a href="#popular" class="text-dark text-decoration-none">Popular</a>
+        <a href="#review" class="text-dark text-decoration-none">Reviews</a>
+      </div>
+    </header>
+    <div
+      class="content my-5 mx-5 p-1 top-50 d-flex flex-column gap-2 translate-middle-y position-absolute"
+    >
+      <h1
+        class="text-start text-light border-bottom border-2 border-light pb-1"
+      >
+        Welcome to <span class="text-warning">Prime Eats</span>
+      </h1>
+      <p class="text-start mw-100 text-light p-2 rounded-3">
+        At Prime Eats, we believe food is not just a meal, it’s an experience.
+        Our chefs craft every dish with passion, creativity, and the finest
+        ingredients. From sizzling grills to creamy pastas, from refreshing
+        drinks to indulgent desserts — we bring global flavours to your plate
+        with a touch of class. Whether you’re dining in, taking out, or
+        reserving a table for a special moment, Prime Eats promises flavour,
+        comfort, and a vibe you won’t forget.
+      </p>
+      <div class="btn-group d-flex gap-2">
+        <button class="btn btn-light py-2 px-4 rounded-pill">
+          <a href="./reservations.html" class="text-decoration-none text-dark"
+            >Reservations
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              fill="currentColor"
+              class="bi bi-journal-plus"
+              viewBox="0 0 16 16"
+            >
+              <path
+                fill-rule="evenodd"
+                d="M8 5.5a.5.5 0 0 1 .5.5v1.5H10a.5.5 0 0 1 0 1H8.5V10a.5.5 0 0 1-1 0V8.5H6a.5.5 0 0 1 0-1h1.5V6a.5.5 0 0 1 .5-.5"
+              />
+              <path
+                d="M3 0h10a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2v-1h1v1a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1H3a1 1 0 0 0-1 1v1H1V2a2 2 0 0 1 2-2"
+              />
+              <path
+                d="M1 5v-.5a.5.5 0 0 1 1 0V5h.5a.5.5 0 0 1 0 1h-2a.5.5 0 0 1 0-1zm0 3v-.5a.5.5 0 0 1 1 0V8h.5a.5.5 0 0 1 0 1h-2a.5.5 0 0 1 0-1zm0 3v-.5a.5.5 0 0 1 1 0v.5h.5a.5.5 0 0 1 0 1h-2a.5.5 0 0 1 0-1z"
+              />
+            </svg>
+          </a>
+        </button>
+        <button class="btn btn-light py-2 px-4 rounded-pill">
+          <a href="./menu.html" class="text-decoration-none text-dark"
+            >Menu
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              fill="currentColor"
+              class="bi bi-card-list"
+              viewBox="0 0 16 16"
+            >
+              <path
+                d="M14.5 3a.5.5 0 0 1 .5.5v9a.5.5 0 0 1-.5.5h-13a.5.5 0 0 1-.5-.5v-9a.5.5 0 0 1 .5-.5zm-13-1A1.5 1.5 0 0 0 0 3.5v9A1.5 1.5 0 0 0 1.5 14h13a1.5 1.5 0 0 0 1.5-1.5v-9A1.5 1.5 0 0 0 14.5 2z"
+              />
+              <path
+                d="M5 8a.5.5 0 0 1 .5-.5h7a.5.5 0 0 1 0 1h-7A.5.5 0 0 1 5 8m0-2.5a.5.5 0 0 1 .5-.5h7a.5.5 0 0 1 0 1h-7a.5.5 0 0 1-.5-.5m0 5a.5.5 0 0 1 .5-.5h7a.5.5 0 0 1 0 1h-7a.5.5 0 0 1-.5-.5m-1-5a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0M4 8a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0m0 2.5a.5.5 0 1 1-1 0 .5.5 0 0 1 1 0"
+              />
+            </svg>
+          </a>
+        </button>
+      </div>
+    </div>
+    <div class="container">
+      <div
+        id="popular"
+        class="information d-flex justify-content-between align-items-center"
+      >
+        <div class="text">
+          <h1 class="border-bottom border-2 border-dark">Popular Dishes</h1>
+          <p>
+            At our restaurant, every meal is crafted to excite your taste buds
+            and leave you wanting more. From our sizzling grilled chicken to our
+            creamy pasta and perfectly baked pizzas, each dish is made with
+            fresh ingredients and rich flavours. Whether you're craving
+            something spicy, savoury, or sweet, our popular dishes bring
+            together the best of local and continental recipes - all served hot,
+            fresh, and full of flavour.
+          </p>
+        </div>
+        <img src="./media/food.png" alt="" />
+      </div>
+      <div class="carousel my-3 w-100 overflow-hidden position-relative">
+        <div class="carousel-track d-flex p-3 gap-4">
+          <div class="card p-3 d-flex flex-column align-items-center">
+            <img src="./media/background (17).jpg" alt="" />
+            <p> Burger</p>
+            <button
+              id="btn"
+              class="btn rounded-pill btn-secondary text-center text-light"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                fill="currentColor"
+                class="bi bi-cart-plus"
+                viewBox="0 0 16 16"
+              >
+                <path
+                  d="M9 5.5a.5.5 0 0 0-1 0V7H6.5a.5.5 0 0 0 0 1H8v1.5a.5.5 0 0 0 1 0V8h1.5a.5.5 0 0 0 0-1H9z"
+                />
+                <path
+                  d="M.5 1a.5.5 0 0 0 0 1h1.11l.401 1.607 1.498 7.985A.5.5 0 0 0 4 12h1a2 2 0 1 0 0 4 2 2 0 0 0 0-4h7a2 2 0 1 0 0 4 2 2 0 0 0 0-4h1a.5.5 0 0 0 .491-.408l1.5-8A.5.5 0 0 0 14.5 3H2.89l-.405-1.621A.5.5 0 0 0 2 1zm3.915 10L3.102 4h10.796l-1.313 7zM6 14a1 1 0 1 1-2 0 1 1 0 0 1 2 0m7 0a1 1 0 1 1-2 0 1 1 0 0 1 2 0"
+                />
+              </svg>
+              Add to Cart
+            </button>
+          </div>
+          <div class="card p-3 d-flex flex-column align-items-center">
+            <img src="./media/background (4).jpg" alt="" />
+            <p>Pizza</p>
+            <button
+              id="btn"
+              class="btn rounded-pill btn-secondary text-center text-light"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                fill="currentColor"
+                class="bi bi-cart-plus"
+                viewBox="0 0 16 16"
+              >
+                <path
+                  d="M9 5.5a.5.5 0 0 0-1 0V7H6.5a.5.5 0 0 0 0 1H8v1.5a.5.5 0 0 0 1 0V8h1.5a.5.5 0 0 0 0-1H9z"
+                />
+                <path
+                  d="M.5 1a.5.5 0 0 0 0 1h1.11l.401 1.607 1.498 7.985A.5.5 0 0 0 4 12h1a2 2 0 1 0 0 4 2 2 0 0 0 0-4h7a2 2 0 1 0 0 4 2 2 0 0 0 0-4h1a.5.5 0 0 0 .491-.408l1.5-8A.5.5 0 0 0 14.5 3H2.89l-.405-1.621A.5.5 0 0 0 2 1zm3.915 10L3.102 4h10.796l-1.313 7zM6 14a1 1 0 1 1-2 0 1 1 0 0 1 2 0m7 0a1 1 0 1 1-2 0 1 1 0 0 1 2 0"
+                />
+              </svg>
+              Add to Cart
+            </button>
+          </div>
+          <div class="card p-3 d-flex flex-column align-items-center">
+            <img src="./media/food (18).jpg" alt="" />
+            <p> Pasta</p>
+            <button
+              id="btn"
+              class="btn rounded-pill btn-secondary text-center text-light"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                fill="currentColor"
+                class="bi bi-cart-plus"
+                viewBox="0 0 16 16"
+              >
+                <path
+                  d="M9 5.5a.5.5 0 0 0-1 0V7H6.5a.5.5 0 0 0 0 1H8v1.5a.5.5 0 0 0 1 0V8h1.5a.5.5 0 0 0 0-1H9z"
+                />
+                <path
+                  d="M.5 1a.5.5 0 0 0 0 1h1.11l.401 1.607 1.498 7.985A.5.5 0 0 0 4 12h1a2 2 0 1 0 0 4 2 2 0 0 0 0-4h7a2 2 0 1 0 0 4 2 2 0 0 0 0-4h1a.5.5 0 0 0 .491-.408l1.5-8A.5.5 0 0 0 14.5 3H2.89l-.405-1.621A.5.5 0 0 0 2 1zm3.915 10L3.102 4h10.796l-1.313 7zM6 14a1 1 0 1 1-2 0 1 1 0 0 1 2 0m7 0a1 1 0 1 1-2 0 1 1 0 0 1 2 0"
+                />
+              </svg>
+              Add to Cart
+            </button>
+          </div>
+          <div class="card p-3 d-flex flex-column align-items-center">
+            <img src="./media/food (13).jpg" alt="" />
+            <p>Cake</p>
+            <button
+              id="btn"
+              class="btn rounded-pill btn-secondary text-center text-light"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                fill="currentColor"
+                class="bi bi-cart-plus"
+                viewBox="0 0 16 16"
+              >
+                <path
+                  d="M9 5.5a.5.5 0 0 0-1 0V7H6.5a.5.5 0 0 0 0 1H8v1.5a.5.5 0 0 0 1 0V8h1.5a.5.5 0 0 0 0-1H9z"
+                />
+                <path
+                  d="M.5 1a.5.5 0 0 0 0 1h1.11l.401 1.607 1.498 7.985A.5.5 0 0 0 4 12h1a2 2 0 1 0 0 4 2 2 0 0 0 0-4h7a2 2 0 1 0 0 4 2 2 0 0 0 0-4h1a.5.5 0 0 0 .491-.408l1.5-8A.5.5 0 0 0 14.5 3H2.89l-.405-1.621A.5.5 0 0 0 2 1zm3.915 10L3.102 4h10.796l-1.313 7zM6 14a1 1 0 1 1-2 0 1 1 0 0 1 2 0m7 0a1 1 0 1 1-2 0 1 1 0 0 1 2 0"
+                />
+              </svg>
+              Add to Cart
+            </button>
+          </div>
+          <div class="card p-3 d-flex flex-column align-items-center">
+            <img src="./media/placeHolder (1).jpg" alt="" />
+            <p>🥤 Drink</p>
+            <button
+              id="btn"
+              class="btn rounded-pill btn-secondary text-center text-light"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                fill="currentColor"
+                class="bi bi-cart-plus"
+                viewBox="0 0 16 16"
+              >
+                <path
+                  d="M9 5.5a.5.5 0 0 0-1 0V7H6.5a.5.5 0 0 0 0 1H8v1.5a.5.5 0 0 0 1 0V8h1.5a.5.5 0 0 0 0-1H9z"
+                />
+                <path
+                  d="M.5 1a.5.5 0 0 0 0 1h1.11l.401 1.607 1.498 7.985A.5.5 0 0 0 4 12h1a2 2 0 1 0 0 4 2 2 0 0 0 0-4h7a2 2 0 1 0 0 4 2 2 0 0 0 0-4h1a.5.5 0 0 0 .491-.408l1.5-8A.5.5 0 0 0 14.5 3H2.89l-.405-1.621A.5.5 0 0 0 2 1zm3.915 10L3.102 4h10.796l-1.313 7zM6 14a1 1 0 1 1-2 0 1 1 0 0 1 2 0m7 0a1 1 0 1 1-2 0 1 1 0 0 1 2 0"
+                />
+              </svg>
+              Add to Cart
+            </button>
+          </div>
+          <div class="card p-3 d-flex flex-column align-items-center">
+            <img src="./media/placeHolder (1).jpg" alt="" />
+            <p>🍗 Chicken</p>
+            <button
+              id="btn"
+              class="btn rounded-pill btn-secondary text-center text-light"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="16"
+                height="16"
+                fill="currentColor"
+                class="bi bi-cart-plus"
+                viewBox="0 0 16 16"
+              >
+                <path
+                  d="M9 5.5a.5.5 0 0 0-1 0V7H6.5a.5.5 0 0 0 0 1H8v1.5a.5.5 0 0 0 1 0V8h1.5a.5.5 0 0 0 0-1H9z"
+                />
+                <path
+                  d="M.5 1a.5.5 0 0 0 0 1h1.11l.401 1.607 1.498 7.985A.5.5 0 0 0 4 12h1a2 2 0 1 0 0 4 2 2 0 0 0 0-4h7a2 2 0 1 0 0 4 2 2 0 0 0 0-4h1a.5.5 0 0 0 .491-.408l1.5-8A.5.5 0 0 0 14.5 3H2.89l-.405-1.621A.5.5 0 0 0 2 1zm3.915 10L3.102 4h10.796l-1.313 7zM6 14a1 1 0 1 1-2 0 1 1 0 0 1 2 0m7 0a1 1 0 1 1-2 0 1 1 0 0 1 2 0"
+                />
+              </svg>
+              Add to Cart
+            </button>
+          </div>
+            
+        </div>
+      </div>
+      <div class="review d-flex flex-column my-5 gap-3">
+        <div
+          class="review-information n d-flex justify-content-between align-items-center"
+        >
+          <div class="text">
+            <h1 class="border-bottom border-2 border-dark">Customer Reviews</h1>
+            <p>
+              Our customers are at the heart of everything we do, and their
+              satisfaction says it all. From first-time visitors to returning
+              food lovers, everyone has something great to say about our meals,
+              service, and warm atmosphere. Many describe our dishes as
+              “flavour-packed,” “perfectly cooked,” and “worth every bite.”
+              We’re proud to serve a community that keeps coming back for more —
+              because here, every plate tells a story of taste, care, and
+              passion.
+            </p>
+          </div>
+          <img src="./media/reviews.jpg" class="rounde-circle" alt="" />
+        </div>
+        <div id="review" class="reviews w-100 d-grid my-4 row-gap-3">
+          <div class="row">
+            <div class="col-xl-4 col-md-6">
+              <div
+                class="review-card my-5 bg-light rounded d-flex w-100 flex-column gap-2 p-2 align-items-start justify-content-center"
+              >
+                <div class="rating"></div>
+                <div class="description">
+                  Prime Eats never misses! Their grilled chicken is beyond
+                  amazing — juicy, tasty, and served hot every time.
+                </div>
+                <div class="profile d-flex text-center gap-2">
+                  <img src="./media/profile (1).jpg" alt="" />
+                  <h4 class="name">Sarah O.</h4>
+                </div>
+              </div>
+            </div>
+            <div class="col-xl-4 col-md-6">
+              <div
+                class="review-card my-5 bg-light rounded d-flex w-100 flex-column gap-2 p-2 align-items-start justify-content-center"
+              >
+                <div class="rating"></div>
+                <div class="description">
+                  The atmosphere is calm and elegant. Loved the Alfredo Pasta —
+                  creamy and perfectly cooked
+                </div>
+                <div class="profile d-flex gap-2">
+                  <img src="./media/profile (2).jpg" alt="" />
+                  <h4 class="name">Micheal A.</h4>
+                </div>
+              </div>
+            </div>
+            <div class="col-xl-4 col-md-6">
+              <div
+                class="review-card my-5 bg-light rounded d-flex w-100 flex-column gap-2 p-2 align-items-start justify-content-center"
+              >
+                <div class="rating"></div>
+                <div class="description">
+                  The Jollof Royale? Unreal! Honestly, I could eat that every
+                  single day.
+                </div>
+                <div class="profile d-flex gap-2">
+                  <img src="./media/profile (3).jpg" alt="" />
+                  <h4 class="name">Chisom D.</h4>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-xl-4 col-md-6">
+              <div
+                class="review-card my-5 bg-light rounded d-flex w-100 flex-column gap-2 p-2 align-items-start justify-content-center"
+              >
+                <div class="rating"></div>
+                <div class="description">
+                  Friendly staff, quick service, and their desserts are
+                  next-level good.
+                </div>
+                <div class="profile d-flex gap-2">
+                  <img src="./media/profile (4).jpg" alt="" />
+                  <h4 class="name">Daniel O.</h4>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-xl-4 col-md-6">
+              <div
+                class="review-card my-5 bg-light rounded d-flex w-100 flex-column gap-2 p-2 align-items-start justify-content-center"
+              >
+                <div class="rating"></div>
+                <div class="description">
+                  I Really enjoyed the food here, it's really good, tasty and
+                  yummy
+                </div>
+                <div class="profile d-flex gap-2">
+                  <img src="./media/profile (5).jpg" alt="" />
+                  <h4 class="name">Ronkelon O.</h4>
+                </div>
+              </div>
+            </div>
+            <div class="col-xl-4 col-md-6">
+              <div
+                class="review-card my-5 bg-light rounded d-flex w-100 flex-column gap-2 p-2 align-items-start justify-content-center"
+              >
+                <div class="rating"></div>
+                <div class="description">
+                  <input
+                    type="text"
+                    name=""
+                    id="description"
+                    class="p-2"
+                    placeholder="Add a Review"
+                    id=""
+                  />
+                </div>
+                <div class="profile d-flex gap-2">
+                  <input
+                    type="text"
+                    name=""
+                    class="p-2"
+                    id="name"
+                    placeholder="Enter Name"
+                  />
+                </div>
+                <button class="btn btn-warning p-2" id="btn">Submit</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

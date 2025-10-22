@@ -1,0 +1,143 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(to bottom, transparent 100vh, #e8e8e8 0),url(media/background\ \(6\).jpg) top/cover no-repeat;
+  width: 100%;
+  min-height: 100vh;
+  height: fit-content;
+}
+
+header .text-logo h1 {
+  font-family: "serif";
+}
+
+header a:hover{
+    transform: translateY(-5%);
+    transition: transform 0.4s ease ;
+}
+
+.content {
+  max-width: 600px;
+  width: 100%;
+}
+
+.content h1 {
+  font-family: "anton";
+}
+
+.content p {
+  font-family: "poppins";
+  backdrop-filter: blur(10px);
+}
+
+.container {
+  margin-top: 90vh;
+}
+
+.carousel-track {
+  animation: scroll 10s linear infinite;
+}
+
+.card {
+  height: 350px;
+  flex: 0 0 350px;
+  cursor: pointer;
+  transition: transform 0.5s ease, box-shadow 0.3s ease;
+}
+
+/* 🔥 Scale up & stop on hover */
+.carousel:hover .carousel-track {
+  animation-play-state: paused;
+}
+
+.card:hover {
+  transform: scale(1.01);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+}
+
+/* 🎞 Animation for auto-scroll */
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* Make it loop nicely for small screens */
+
+.card img {
+  height: auto;
+  width: 95%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.text{
+    max-width: 650px;
+    width: 100%;
+}
+
+.information img{
+  max-width: 300px;
+}
+
+.information p{
+    font-family: 'poppins';
+}
+
+.review-information p{
+  font-family: 'poppins';
+}
+
+.review-information{
+
+}
+
+.reviews img{
+  width: 40px;
+  border-radius: 50%;
+}
+
+.review-information img{
+  max-width: 200px;
+  border-radius: 50%;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+}
+
+.review-card{
+  max-height: 200px;
+  height: 100%;
+}
+
+@media (max-width: 576px) {
+  .content {
+    width: 80%;
+  }
+  .card {
+    flex: 0 0 250px;
+    height: 250px;
+    animation: scroll 8s linear infinite;
+  };
+  .card:hover{
+    animation-play-state: paused;
+  }
+  .information img{
+    display: none;
+  }
+  .review-information img{
+    display: none;
+  }
+}
+@media (min-width:576px) and (max-width: 768px){
+  .information img{
+    display: none;
+  }
+    .review-information img{
+    display: none;
+  }
+  .content {
+    width: 80%;
+  }
+}

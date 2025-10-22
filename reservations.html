@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Anton&family=BBH+Sans+Bogle&family=BBH+Sans+Hegarty&family=Bebas+Neue&family=Licorice&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+
+    <link rel="stylesheet" href="resservations.css" />
+    <script src="./reservations.js" defer></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reservations</title>
+  </head>
+  <body>
+    <div class="nav-menu">
+        <div class="logo"></div>
+        <div class="links"></div>
+        <div class="socials"></div>
+    </div>
+    <div class="container d-flex justify-content-center align-items-center">
+      <div class="reservation-contact rounded w-100 d-flex flex-wrap">
+        <div
+          class="reservation flex-column rounded-top justify-content-end w-50 d-flex bg-light p-2 align-items-center"
+        >
+        <h1 class="fs-2 border-bottom border-1 border-dark text-dark text-center">Book a table</h1>
+          <form action="">
+            <div class="details">
+              <label for="name">Name</label>
+              <input
+                type="text"
+                id="name"
+                class="w-100 p-2 mb-2"
+                placeholder="Enter your name"
+              />
+              <label for="number">Number</label>
+              <input
+                type="number"
+                name="number"
+                id="number"
+                class="w-100 p-2 mb-2"
+                placeholder="Enter your number"
+              />
+            </div>
+            <div class="details2 d-flex justify-content-evenly gap-2 flew-wrap">
+              <input
+                type="number"
+                placeholder="no of persons"
+                class="w-100 p-2 mb-2"
+                name=""
+                id=""
+              />
+              <input type="date" name="date" id="date" class=" w-100 p-2 mb-2" />
+              <input type="time" name="time" id="time" class="w-100 p-2 mb-2" />
+            </div>
+            <div class="details3">
+              <label for="message">message</label>
+              <textarea
+                name="message"
+                class="w-100 p-2 mb-2"
+                id="message"
+                placeholder=""
+                rows="4"
+              ></textarea>
+            </div>
+            <div class="btn-group d-flex w-100 gap-1 flex-wrap">
+              <button type="reset" class="p-2 bg btn btn-warning">Reset</button>
+              <button type="submit" class="p-2 bg btn btn-warning">
+                Submit
+              </button>
+            </div>
+          </form>
+        </div>
+        <div
+          class="contact rounded-bottom w-50 d-flex p-5 justify-content-center align-items-center flew-wrap text-light bg-warning"
+        >
+          <div class="within d-flex flex-column gap-3">
+            <div class="card-info d-flex justify-content-center align-items-center address bg-dark p-2 rounded">
+              <div class="info d-flex gap-3 align-items-center justify-content-center">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="54"
+                  height="54"
+                  fill="currentColor"
+                  class="bi bi-geo-alt"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    d="M12.166 8.94c-.524 1.062-1.234 2.12-1.96 3.07A32 32 0 0 1 8 14.58a32 32 0 0 1-2.206-2.57c-.726-.95-1.436-2.008-1.96-3.07C3.304 7.867 3 6.862 3 6a5 5 0 0 1 10 0c0 .862-.305 1.867-.834 2.94M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10"
+                  />
+                  <path
+                    d="M8 8a2 2 0 1 1 0-4 2 2 0 0 1 0 4m0 1a3 3 0 1 0 0-6 3 3 0 0 0 0 6"
+                  />
+                </svg>
+                <h5 class="fs-5">
+                  45 innovation Drive, Tech Valley Estate, Ikeja, Lagos State,
+                  Nigeria.
+                </h5>
+              </div>
+            </div>
+            <div class="card-info phone bg-dark p-2 d-flex justify-content-center align-items-center rounded">
+              <div class="info d-flex align-items-center gap-3">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  fill="currentColor"
+                  class="bi bi-phone"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    d="M11 1a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1zM5 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2z"
+                  />
+                  <path d="M8 14a1 1 0 1 0 0-2 1 1 0 0 0 0 2" />
+                </svg>
+                <h5>07040901000</h5>
+              </div>
+            </div>
+            <div class="card-info Email bg-dark p-2 d-flex justify-content-center align-items-center rounded">
+              <div class="info d-flex gap-3 align-items-center">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  fill="currentColor"
+                  class="bi bi-envelope"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741M1 11.105l4.708-2.897L1 5.383z"
+                  />
+                </svg>
+                <h5>primestudios2025@gmail.com</h5>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
